@@ -1,4 +1,4 @@
-# Roll the Dice
+# roll-the-dice
 
 Flutter aplikácia, ktorá po kliknutí na tlačidlo zobrazí náhodnú stranu kocky (1–6).
 

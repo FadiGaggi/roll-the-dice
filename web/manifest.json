@@ -1,6 +1,6 @@
 {
-    "name": "roll_the_dice",
-    "short_name": "roll_the_dice",
+    "name": "roll-the-dice",
+    "short_name": "roll-the-dice",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
